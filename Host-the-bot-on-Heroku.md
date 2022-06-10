@@ -55,7 +55,7 @@ Choose a public endpoint server and save it with the other values you saved befo
 
 #### **Deploying the bot to Heroku**
 
-Click on the "**Deploy to Heroku**" button at the top of the page or here:
+Click on the "**Deploy to Heroku**" button:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 
