@@ -51,3 +51,11 @@ $ python3 bot.py
 ```
 
 
+## **Invite the bot to your Discord server**
+
+To add the bot to your server you will need to have the permission to **Manage Server**.
+You will be able to add your bot using this link:
+
+```https://discord.com/api/oauth2/authorize?client_id=<your-bot-client-id>&permissions=8&scope=applications.commands%20bot```
+
+**NOTE**: you have to change the ```<your-bot-client-id>``` to your client id. You can get it from the [Discord Developer Portal](https://discord.com/developers/applications).
