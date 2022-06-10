@@ -10,3 +10,11 @@ TTS is a **Text-to-Speech** bot for Discord. It uses the **[gTTS](https://pypi.o
 * Easily self-hostable on any server (even on [Heroku](https://www.heroku.com))!
 * Easy to use!
 * It's free!
+
+# **Installation**
+
+**The officially supported platforms are:**
+* Windows
+* Most Linux distributions
+
+(It may work on MacOS, but I haven't tested it)
