@@ -13,7 +13,7 @@ It will ask you if you want to continue, click "**Yes, do it!**".
 
 ![Yes, do it!](https://github.com/CoccodrillooXDS/TTS-bot/blob/master/assets/004-Create-Bot.png)
 
-You will now see a lot of informations and options about your new shiny bot, you will have to turn all "**Privileged Gateway Intents**" on by scrolling down in the page.
+You will now see a lot of informations and options about your new shiny bot, you will have to turn "**Message Content Intent**" on by scrolling down in the page.
 
 ![A wild bot appeared!](https://github.com/CoccodrillooXDS/TTS-bot/blob/master/assets/005-Create-Bot.png)
 ![Privileged Gateway Intents](https://github.com/CoccodrillooXDS/TTS-bot/blob/master/assets/006-Create-Bot.png)
