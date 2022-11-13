@@ -7,7 +7,7 @@ TTS is a **Text-to-Speech** bot for Discord. It uses the **[gTTS](https://pypi.o
 * Give your text a voice!
 * Read your text aloud!
 * Run on any platform!
-* Easily self-hostable on any server (even on [Heroku](https://www.heroku.com))!
+* Easily self-hostable on any server!
 * Easy to use!
 * It's free!
 
