@@ -38,7 +38,7 @@ $ pip3 install -r requirements.txt
 
 #### **Export the TOKEN variable**
 
-The bot grabs the token from Envirorment Variables. You can do this by running the following command in the terminal:
+The bot grabs the token from Environment Variables. You can do this by running the following command in the terminal:
 ```
 $ export TOKEN=<your token>
 ```
